@@ -22,12 +22,18 @@ The first experimental ZIP includes a separately modified client HTML, the HIM l
 
 Advanced HAVOOK features such as ESP, Fly, Elytra Boost, Trigger Bot, Chest ESP, Mob ESP, Player ESP, Item ESP, Hitman Radar and Trajectories are not implemented yet.
 
+## Installation
+
+The ZIP package is currently available as the downloadable build supplied with this project conversation. It is not yet attached as a GitHub Release asset.
+
+- [MacBook Air installation guide](docs/MACOS-INSTALLATION.md)
+- [Mod package installation and file details](mod/README.md)
+
 ## Documentation
 
 - [Alpha 0.1.0 feature status](docs/ALPHA-0.1.0.md)
 - [Compatibility notes](docs/COMPATIBILITY.md)
 - [Development roadmap](docs/ROADMAP.md)
-- [Mod package installation](mod/README.md)
 
 ## Target
 
