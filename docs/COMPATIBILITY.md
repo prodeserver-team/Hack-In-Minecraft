@@ -2,9 +2,13 @@
 
 ## Current target
 
-- Minecraft protocol/game version: 1.12.2
+- Minecraft / Eaglercraft: 1.12.2
 - Base: Galactic Client 8.0.0 HTML client
-- Runtime observed in the supplied client: compiled Eaglercraft WASM-GC
+- Runtime: compiled Eaglercraft WASM-GC
+
+## Browser requirements
+
+The WASM-GC runtime needs both WasmGC and JSPI. See the Browser compatibility page for version requirements.
 
 ## Important distinction
 
@@ -22,4 +26,4 @@ The HAVOOK feature list is a porting target, not proof that those features alrea
 
 ## Current status
 
-The repository is documentation and project scaffolding at this stage. No functional hack modules have been ported or verified yet.
+Version 0.1.1 includes a HIM branding layer and experimental basic controls. They have not yet been validated in a live gameplay session. Advanced HAVOOK modules remain unimplemented.
