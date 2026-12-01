@@ -1,27 +1,33 @@
 # Installation sur MacBook Air
 
-## Navigateur
+## Navigateur requis
 
-Utilise une version récente de Chrome, Firefox ou Safari. Le client fourni est en WASM-GC. Safari prend en charge WebAssembly Garbage Collection depuis Safari 18.2 ; une version plus récente est recommandée.
+Le client fourni est en WASM-GC et demande **WasmGC + JSPI**. Les deux fonctionnalités sont nécessaires.
+
+Au 1er décembre 2026, utilise :
+- Chrome 137 ou plus récent
+- Firefox 153 ou plus récent
+- Safari 27 ou plus récent
+- Edge 137 ou plus récent
+
+Safari 18.2–26.6 prend en charge WasmGC, mais pas JSPI ; ce n'est donc pas suffisant pour ce client WASM-GC.
 
 ## Installation
 
-1. Télécharge le fichier `Hack-In-Minecraft-WASM-GC-0.1.0.zip`.
+1. Télécharge le fichier Hack-In-Minecraft-WASM-GC-0.1.1.zip.
 2. Dans Finder, ouvre **Téléchargements**.
 3. Double-clique sur le ZIP pour l'extraire.
 4. Ouvre le dossier extrait.
-5. Double-clique sur `client/Hack-In-Minecraft.html` pour l'ouvrir dans ton navigateur.
-6. Attends que le client Minecraft charge.
-7. Appuie sur **fn + F7** pour ouvrir le menu HIM sur le clavier MacBook Air.
-8. Clique sur les modules pour les activer ou les désactiver.
+5. Ouvre client/Hack-In-Minecraft.html dans un navigateur compatible.
+6. Attends que Minecraft soit chargé.
+7. Clique sur le bouton **HIM** en haut à droite pour ouvrir le menu.
+
+Raccourcis alternatifs : fn + F7, F7 ou F6.
 
 ## Dépannage
 
-- Si F7 contrôle la musique ou le volume, utilise `fn + F7`.
-- Si le client ne démarre pas, mets ton navigateur à jour et réessaie avec Chrome ou Firefox.
-- Si le menu HIM ne s'ouvre pas, vérifie que le client est complètement chargé et essaie `fn + F7`.
-- Cette version est expérimentale : les commandes clavier simulées doivent encore être testées en jeu.
+- Écran noir, jeu qui ne démarre pas ou erreur WebAssembly/JSPI : mets le navigateur à jour ou essaie Chrome/Firefox compatible.
+- Le jeu démarre, mais le menu ne s'ouvre pas : clique le bouton **HIM** en haut à droite.
+- Un module passe sur ON sans effet visible : cette commande expérimentale doit encore être validée en jeu.
 
-## Version
-
-Hack In Minecraft 0.1.0-beta — Created by PRODESERVER.
+**Version :** Hack In Minecraft 0.1.1-beta — Created by PRODESERVER.
